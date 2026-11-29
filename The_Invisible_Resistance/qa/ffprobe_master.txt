@@ -1,0 +1,3 @@
+stream|codec_name=h264|profile=High|width=1080|height=1920|pix_fmt=yuv420p|color_range=tv|color_space=bt709|r_frame_rate=30/1|duration=90.000000|nb_frames=2700
+stream|codec_name=aac|profile=LC|sample_rate=48000|channels=2|r_frame_rate=0/0|duration=90.000000|nb_frames=4216
+format|duration=90.000000|size=20479834|bit_rate=1820429

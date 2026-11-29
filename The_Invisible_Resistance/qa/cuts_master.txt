@@ -1,0 +1,3 @@
+cuts []
+not_cuts []
+shots 1

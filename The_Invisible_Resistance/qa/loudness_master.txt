@@ -1,0 +1,3 @@
+    I:         -18.9 LUFS
+    LRA:         9.4 LU
+    Peak:       -1.5 dBFS

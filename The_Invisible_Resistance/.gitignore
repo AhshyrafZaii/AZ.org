@@ -6,3 +6,4 @@ qa/test_*.png
 qa/*.log
 exports/_*.mp4
 .remotion/
+qa/master/

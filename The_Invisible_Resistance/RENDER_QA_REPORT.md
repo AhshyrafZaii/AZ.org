@@ -55,4 +55,22 @@ Date: 2026-11-29 · Composition `InvisibleResistance` · Remotion 4.0.547 · Thr
 - The reference videos were never supplied, so no shot-by-shot reference comparison was possible.
 
 ## Final validation (master)
-_Filled after the master render; see below._
+All checks below were run on the delivered file `exports/THE_INVISIBLE_RESISTANCE_MASTER.mp4`.
+
+| Check | Result |
+|---|---|
+| Container / codecs | MP4, H.264 High + AAC-LC 48 kHz stereo, `+faststart` |
+| Resolution / rate | **1080 × 1920**, **30/1 fps** |
+| Frames / duration | **2700 frames**, video **90.000 s**, audio **90.000 s** |
+| Pixel format | `yuv420p`, `color_range=tv`, BT.709 tagged |
+| Size / bitrate | 20.5 MB · ~1.82 Mb/s |
+| Full decode (`ffmpeg -v error -f null`) | **0 errors** (master and preview) |
+| Loudness (EBU R128) | **−18.9 LUFS** integrated, LRA 9.4 LU, peak **−1.5 dBFS** |
+| Unintended cuts (`hyperframes measure cuts`) | **0 cuts, 0 flashes, 1 continuous shot**. The designed S01→S02 match cut reads as continuous because of the tonal bridge |
+| Sampled frames | 28 frames across every scene and boundary (`qa/sheet_master.png`), all clean |
+| Preview | 540 × 960, 2700 frames, 90.000 s, derived from the master |
+| Render time | ~10 min master render + finishing pass (4 vCPU, software GL) |
+
+SHA-256 checksums are in `qa/sha256.txt`. The raw ffprobe output is in `qa/ffprobe_master.txt`.
+
+**Verdict:** meets the technical acceptance criteria. **Publication is gated on** checking E02 and E03 by hand (RESEARCH_REGISTER) and on Remotion licence eligibility (ASSET_LICENSE_REGISTER).
