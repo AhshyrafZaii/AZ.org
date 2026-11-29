@@ -31,7 +31,7 @@ export const VO: VoSegment[] = [
   {scene: 'S04B', from: 912, to: 1014, text: 'Kita bertangguh untuk mengelakkan rasa tidak selesa.', burn: true},
   {scene: 'S04C', from: 1032, to: 1134, text: 'Kadangkala, kita kurang menghayati makna solat.', burn: true},
   {scene: 'S04D', from: 1152, to: 1254, text: 'Tekanan dan keletihan menjadikan tindakan lebih sukar.', burn: true},
-  {scene: 'S04E', from: 1272, to: 1374, text: 'Tanpa rutin, kita mudah bergantung pada mood.', burn: true},
+  {scene: 'S04E', from: 1298, to: 1376, text: 'Tanpa rutin, kita mudah bergantung pada mood.', burn: true},
   {scene: 'S04F', from: 1392, to: 1494, text: 'Persekitaran juga boleh membantu atau menghalang kita.', burn: true},
   {scene: 'S05', from: 1530, to: 1724, text: 'Apabila bertangguh memberikan kelegaan sementara, kita mungkin mengulanginya.', burn: true},
   {scene: 'S05', from: 1730, to: 1910, text: 'Lama-kelamaan, penangguhan boleh menjadi kebiasaan.', burn: true},

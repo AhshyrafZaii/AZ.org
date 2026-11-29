@@ -19,7 +19,7 @@ Sumber tunggal untuk masa dan teks: `src/config/copy.ts` (`VO`). Fail sari kata:
 | 7 | 04B | 00:30.12 | 00:33.24 | Kita bertangguh untuk mengelakkan rasa tidak selesa. | |
 | 8 | 04C | 00:34.12 | 00:37.24 | Kadangkala, kita kurang menghayati makna solat. | Perlahan, jujur. |
 | 9 | 04D | 00:38.12 | 00:41.24 | Tekanan dan keletihan menjadikan tindakan lebih sukar. | Berat, tapi tidak dramatik. |
-| 10 | 04E | 00:42.12 | 00:45.24 | Tanpa rutin, kita mudah bergantung pada mood. | |
+| 10 | 04E | 00:43.08 | 00:45.26 | Tanpa rutin, kita mudah bergantung pada mood. | |
 | 11 | 04F | 00:46.12 | 00:49.24 | Persekitaran juga boleh membantu atau menghalang kita. | Seimbang, kedua-dua arah. |
 | 12 | S05 | 00:51.00 | 00:57.14 | Apabila bertangguh memberikan kelegaan sementara, kita mungkin mengulanginya. | Tekan "sementara". |
 | 13 | S05 | 00:57.20 | 01:03.20 | Lama-kelamaan, penangguhan boleh menjadi kebiasaan. | |

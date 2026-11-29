@@ -295,8 +295,10 @@ const Rods: React.FC<{m: Mats}> = ({m}) => {
 const Plane: React.FC<{m: Mats}> = ({m}) => {
   const f = useF();
   const s = planeAt(f);
-  if (s.vis <= 0 && (f < 1260 || f > 1530)) return null;
-  const y = s.y - 2.6 * (1 - Math.min(1, (f - 1262) / 34 > 0 ? Math.min(1, (f - 1262) / 34) : 0));
+  if (f < 1258 || f > 1532) return null;
+  // Rises from well below frame (never pops into view), as the camera tilts down.
+  const enter = Math.min(1, Math.max(0, (f - 1258) / 40));
+  const y = s.y - 6 * Math.pow(1 - enter, 3);
   return (
     <mesh position={[0, y, 0.05]} material={m.plain} receiveShadow castShadow>
       <boxGeometry args={[3.4, 0.3, 3.6, 1, 1, 1]} />

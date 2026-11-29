@@ -100,14 +100,14 @@
  },
  {
   "scene": "S04E",
-  "from": 1272,
-  "to": 1374,
+  "from": 1298,
+  "to": 1376,
   "text": "Tanpa rutin, kita mudah bergantung pada mood.",
   "burn": true,
-  "in": "00:00:42,400",
-  "out": "00:00:45,800",
-  "seconds": 3.4,
-  "wps": 2.06
+  "in": "00:00:43,267",
+  "out": "00:00:45,867",
+  "seconds": 2.6,
+  "wps": 2.69
  },
  {
   "scene": "S04F",

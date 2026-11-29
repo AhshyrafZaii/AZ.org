@@ -45,7 +45,7 @@ Tekanan dan keletihan menjadikan tindakan
 lebih sukar.
 
 10
-00:00:42,400 --> 00:00:45,800
+00:00:43,267 --> 00:00:45,867
 Tanpa rutin, kita mudah bergantung pada
 mood.
 
