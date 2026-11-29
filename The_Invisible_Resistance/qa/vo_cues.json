@@ -1,0 +1,222 @@
+[
+ {
+  "scene": "S01",
+  "from": 18,
+  "to": 92,
+  "text": "Kita tahu solat itu wajib.",
+  "burn": false,
+  "in": "00:00:00,600",
+  "out": "00:00:03,067",
+  "seconds": 2.47,
+  "wps": 2.03
+ },
+ {
+  "scene": "S01",
+  "from": 96,
+  "to": 176,
+  "text": "Tapi kenapa kadang-kadang, ia terasa begitu berat?",
+  "burn": false,
+  "in": "00:00:03,200",
+  "out": "00:00:05,867",
+  "seconds": 2.67,
+  "wps": 2.63
+ },
+ {
+  "scene": "S02",
+  "from": 200,
+  "to": 380,
+  "text": "Dalam kajian Pew, 76 peratus Muslim dewasa di Malaysia melaporkan solat lima waktu setiap hari.",
+  "burn": true,
+  "in": "00:00:06,667",
+  "out": "00:00:12,667",
+  "seconds": 6,
+  "wps": 2.5
+ },
+ {
+  "scene": "S02",
+  "from": 386,
+  "to": 532,
+  "text": "Namun, angka ini tidak menjelaskan sebab yang lain tidak melakukannya.",
+  "burn": true,
+  "in": "00:00:12,867",
+  "out": "00:00:17,733",
+  "seconds": 4.87,
+  "wps": 2.05
+ },
+ {
+  "scene": "S03",
+  "from": 580,
+  "to": 770,
+  "text": "Mengetahui sesuatu itu penting tidak semestinya membuatkan kita terus melakukannya.",
+  "burn": true,
+  "in": "00:00:19,333",
+  "out": "00:00:25,667",
+  "seconds": 6.33,
+  "wps": 1.58
+ },
+ {
+  "scene": "S04A",
+  "from": 794,
+  "to": 894,
+  "text": "Perhatian kita ditarik oleh keseronokan segera.",
+  "burn": true,
+  "in": "00:00:26,467",
+  "out": "00:00:29,800",
+  "seconds": 3.33,
+  "wps": 1.8
+ },
+ {
+  "scene": "S04B",
+  "from": 912,
+  "to": 1014,
+  "text": "Kita bertangguh untuk mengelakkan rasa tidak selesa.",
+  "burn": true,
+  "in": "00:00:30,400",
+  "out": "00:00:33,800",
+  "seconds": 3.4,
+  "wps": 2.06
+ },
+ {
+  "scene": "S04C",
+  "from": 1032,
+  "to": 1134,
+  "text": "Kadangkala, kita kurang menghayati makna solat.",
+  "burn": true,
+  "in": "00:00:34,400",
+  "out": "00:00:37,800",
+  "seconds": 3.4,
+  "wps": 1.76
+ },
+ {
+  "scene": "S04D",
+  "from": 1152,
+  "to": 1254,
+  "text": "Tekanan dan keletihan menjadikan tindakan lebih sukar.",
+  "burn": true,
+  "in": "00:00:38,400",
+  "out": "00:00:41,800",
+  "seconds": 3.4,
+  "wps": 2.06
+ },
+ {
+  "scene": "S04E",
+  "from": 1272,
+  "to": 1374,
+  "text": "Tanpa rutin, kita mudah bergantung pada mood.",
+  "burn": true,
+  "in": "00:00:42,400",
+  "out": "00:00:45,800",
+  "seconds": 3.4,
+  "wps": 2.06
+ },
+ {
+  "scene": "S04F",
+  "from": 1392,
+  "to": 1494,
+  "text": "Persekitaran juga boleh membantu atau menghalang kita.",
+  "burn": true,
+  "in": "00:00:46,400",
+  "out": "00:00:49,800",
+  "seconds": 3.4,
+  "wps": 2.06
+ },
+ {
+  "scene": "S05",
+  "from": 1530,
+  "to": 1724,
+  "text": "Apabila bertangguh memberikan kelegaan sementara, kita mungkin mengulanginya.",
+  "burn": true,
+  "in": "00:00:51,000",
+  "out": "00:00:57,467",
+  "seconds": 6.47,
+  "wps": 1.24
+ },
+ {
+  "scene": "S05",
+  "from": 1730,
+  "to": 1910,
+  "text": "Lama-kelamaan, penangguhan boleh menjadi kebiasaan.",
+  "burn": true,
+  "in": "00:00:57,667",
+  "out": "00:01:03,667",
+  "seconds": 6,
+  "wps": 0.83
+ },
+ {
+  "scene": "S06",
+  "from": 1975,
+  "to": 2075,
+  "text": "Namun, solat bukan sekadar rutin.",
+  "burn": true,
+  "in": "00:01:05,833",
+  "out": "00:01:09,167",
+  "seconds": 3.33,
+  "wps": 1.5
+ },
+ {
+  "scene": "S06",
+  "from": 2080,
+  "to": 2212,
+  "text": "Allah memerintahkan kita mendirikan solat untuk mengingati-Nya.",
+  "burn": true,
+  "in": "00:01:09,333",
+  "out": "00:01:13,733",
+  "seconds": 4.4,
+  "wps": 1.59
+ },
+ {
+  "scene": "S07",
+  "from": 2262,
+  "to": 2340,
+  "text": "Kurangkan gangguan.",
+  "burn": false,
+  "in": "00:01:15,400",
+  "out": "00:01:18,000",
+  "seconds": 2.6,
+  "wps": 0.77
+ },
+ {
+  "scene": "S07",
+  "from": 2346,
+  "to": 2430,
+  "text": "Bersiap apabila masuk waktu.",
+  "burn": false,
+  "in": "00:01:18,200",
+  "out": "00:01:21,000",
+  "seconds": 2.8,
+  "wps": 1.43
+ },
+ {
+  "scene": "S07",
+  "from": 2436,
+  "to": 2544,
+  "text": "Bina kebiasaan, dan fahami apa yang kita baca.",
+  "burn": false,
+  "in": "00:01:21,200",
+  "out": "00:01:24,800",
+  "seconds": 3.6,
+  "wps": 2.22
+ },
+ {
+  "scene": "S08",
+  "from": 2556,
+  "to": 2596,
+  "text": "Jangan tunggu rasa rajin.",
+  "burn": false,
+  "in": "00:01:25,200",
+  "out": "00:01:26,533",
+  "seconds": 1.33,
+  "wps": 3
+ },
+ {
+  "scene": "S08",
+  "from": 2598,
+  "to": 2688,
+  "text": "Kembalilah kepada Allah, bermula dengan solat seterusnya.",
+  "burn": true,
+  "in": "00:01:26,600",
+  "out": "00:01:29,600",
+  "seconds": 3,
+  "wps": 2.33
+ }
+]

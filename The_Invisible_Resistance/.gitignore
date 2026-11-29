@@ -1,0 +1,8 @@
+node_modules/
+out/
+reference/
+qa/iter*/
+qa/test_*.png
+qa/*.log
+exports/_*.mp4
+.remotion/

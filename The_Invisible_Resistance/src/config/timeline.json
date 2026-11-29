@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 2700,
+  "scenes": [
+    {"id": "S01", "name": "THE QUESTION",          "from": 0,    "to": 180},
+    {"id": "S02", "name": "THE REALITY",           "from": 180,  "to": 540},
+    {"id": "S03", "name": "THE INVISIBLE GAP",     "from": 540,  "to": 780},
+    {"id": "S04A","name": "KEPUASAN SEGERA",       "from": 780,  "to": 900},
+    {"id": "S04B","name": "SIKAP BERTANGGUH",      "from": 900,  "to": 1020},
+    {"id": "S04C","name": "KURANG PENGHAYATAN",    "from": 1020, "to": 1140},
+    {"id": "S04D","name": "KELETIHAN",             "from": 1140, "to": 1260},
+    {"id": "S04E","name": "KEBIASAAN",             "from": 1260, "to": 1380},
+    {"id": "S04F","name": "PERSEKITARAN",          "from": 1380, "to": 1500},
+    {"id": "S05", "name": "THE AVOIDANCE LOOP",    "from": 1500, "to": 1920},
+    {"id": "S06", "name": "REMEMBER THE PURPOSE",  "from": 1920, "to": 2220},
+    {"id": "S07", "name": "BREAKING THE CYCLE",    "from": 2220, "to": 2550},
+    {"id": "S08", "name": "RETURN",                "from": 2550, "to": 2700}
+  ]
+}
