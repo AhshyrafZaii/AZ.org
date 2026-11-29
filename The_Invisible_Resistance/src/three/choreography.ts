@@ -94,8 +94,10 @@ export const project = (f: number, p3: V3): {x: number; y: number} => {
 
 /* --------------------------------------------------------- environment */
 
-export const bgAt = (f: number) => mixHex(C.void, C.ivory, p(f, 1985, 2120, E.inOutSine));
-export const lightness = (f: number) => p(f, 1985, 2120, E.inOutSine);
+// Dissolve starts after the first S06 narration line has been read, so no
+// text ever sits on a mid-grey background (see inkHard in scenes/ink.ts).
+export const bgAt = (f: number) => mixHex(C.void, C.ivory, lightness(f));
+export const lightness = (f: number) => p(f, 2030, 2140, E.inOutSine);
 
 export const lightsAt = (f: number) => {
   const L = lightness(f);
@@ -335,10 +337,10 @@ export const fragAt = (i: number, f: number): FragState => {
     const leave = p(f, 1238, 1266, E.inCubic);
     if (i === 0 || i === 1) {
       const sign = i === 0 ? 1 : -1;
-      const gap = lerp(1.9, 0.0, p(f, 1172, 1234, (t) => E.inCubic(t) * 0.6 + E.inOutCubic(t) * 0.4));
-      const contact = sign > 0 ? 0.38 + 0.19 + 0.02 : -(0.38 + 0.19 + 0.02);
+      const gap = lerp(0.85, 0.0, p(f, 1172, 1234, (t) => E.inCubic(t) * 0.6 + E.inOutCubic(t) * 0.4));
+      const contact = sign > 0 ? 0.32 + 0.19 + 0.02 : -(0.32 + 0.19 + 0.02);
       const target: V3 = [0, S04_CENTER[1] + contact + sign * gap + sign * leave * 3.4, 0];
-      const scale: V3 = v3lerp([0.3, 0.3, 0.3], [1.1, 0.34, 0.8], move);
+      const scale: V3 = v3lerp([0.3, 0.3, 0.3], [1.1, 0.28, 0.8], Math.pow(move, 2.5)); // grow late, after travel
       return {pos: v3lerp(from, target, move), rot: v3lerp(fromRot, [0, 0.35 * sign, 0], move), scale, visible: true};
     }
     const out: V3 = [from[0] * 2.4, from[1] * 1.6, -6];

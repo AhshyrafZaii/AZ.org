@@ -121,7 +121,7 @@ def scrape(dur, rate_fn, lo=300, hi=2500):
 
 # ------------------------------------------------------------------ bed
 t_all = np.arange(N) / SR
-dark = np.clip(1 - (t_all - fr(1985)) / (fr(2120) - fr(1985)), 0, 1)
+dark = np.clip(1 - (t_all - fr(2030)) / (fr(2140) - fr(2030)), 0, 1)
 drone = (
     0.55 * np.sin(2 * math.pi * 49 * t_all)
     + 0.35 * np.sin(2 * math.pi * 49.4 * t_all + 1)

@@ -4,7 +4,7 @@ import {S06, S07, S08} from '../config/copy';
 import {C, FONT, SAFE, TYPE} from '../design/tokens';
 import {Body, Micro, Reveal, fade} from '../components/Type';
 import {E, p} from '../motion/ease';
-import {ink, inkSoft} from './ink';
+import {ink, inkHard, inkSoft} from './ink';
 
 export const S06Purpose: React.FC = () => {
   const f = useCurrentFrame();
@@ -12,7 +12,7 @@ export const S06Purpose: React.FC = () => {
   const end = 2212;
   return (
     <>
-      <Reveal lines={S06.line} from={2078} to={end} size={TYPE.h1} stagger={9} color={ink(f)} style={{left: SAFE.left, top: 1060}} />
+      <Reveal lines={S06.line} from={2078} to={end} size={TYPE.h1} stagger={9} color={inkHard(f)} style={{left: SAFE.left, top: 1060}} />
       <Micro text={S06.ref} from={2110} to={end} color={C.copper} upper={false} size={22} style={{left: SAFE.left, top: 1376}} />
       <Micro text={S06.note} from={2120} to={end} color={inkSoft(f)} upper={false} size={21} width={860} style={{left: SAFE.left, top: 1410}} />
     </>

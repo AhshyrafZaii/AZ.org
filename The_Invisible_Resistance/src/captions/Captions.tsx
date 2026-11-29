@@ -4,7 +4,7 @@ import {useCurrentFrame} from 'remotion';
 import {VO} from '../config/copy';
 import {FONT, SAFE} from '../design/tokens';
 import {fade} from '../components/Type';
-import {ink} from '../scenes/ink';
+import {inkHard} from '../scenes/ink';
 
 export const Captions: React.FC = () => {
   const f = useCurrentFrame();
@@ -15,7 +15,7 @@ export const Captions: React.FC = () => {
       style={{
         position: 'absolute', left: SAFE.left, top: 1488, width: SAFE.right - SAFE.left - 20,
         fontFamily: FONT.text, fontWeight: 500, fontSize: 33, lineHeight: 1.3, letterSpacing: '-0.005em',
-        color: ink(f), opacity: 0.94 * fade(f, seg.from, seg.to, 6, 6),
+        color: inkHard(f), opacity: 0.94 * fade(f, seg.from, seg.to, 6, 6),
       }}
     >
       {seg.text}
