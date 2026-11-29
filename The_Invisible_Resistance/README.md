@@ -44,8 +44,9 @@ Open the URL it prints and pick **InvisibleResistance**. Props: `captions` (burn
 ```bash
 python3 -I scripts/sound_design.py public/audio/sound_design.wav   # regenerate audio (deterministic)
 node scripts/make_captions.mjs                                      # regenerate the SRT from copy.ts
-scripts/render.sh preview     # 540×960, ~CRF 23  → exports/THE_INVISIBLE_RESISTANCE_PREVIEW.mp4
-scripts/render.sh master      # 1080×1920, CRF 16 → exports/THE_INVISIBLE_RESISTANCE_MASTER.mp4
+scripts/render.sh master      # 1080×1920 → exports/THE_INVISIBLE_RESISTANCE_MASTER.mp4 (~10 min here)
+scripts/render.sh preview     # 540×960 review copy, downscaled from the master
+                              # (renders its own half-res pass if no master exists)
 ```
 `render.sh` uses the Playwright headless shell at `/opt/pw-browsers/...` by default. Set `REMOTION_BROWSER=/path/to/chrome` on another machine, or delete the `--browser-executable` flag to let Remotion download its own. On a machine with a GPU, `--gl=angle` is much faster.
 

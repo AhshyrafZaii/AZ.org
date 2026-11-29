@@ -32,6 +32,7 @@ Date: 2026-11-29 · Composition `InvisibleResistance` · Remotion 4.0.547 · Thr
 | 17 | S05 start | **Second unintended cut at frame 1533** (found by `measure cuts` on master v1): the stone plane was unmounted while still partly in view | Plane falls 9 units with an accelerating ease and is unmounted only at 1546, fully below frame |
 | 18 | S02 | **Qualifier line overlapped "Termasuk dalam ≈24%"** at full resolution (hidden at contact-sheet scale) | Lower block re-laid out: 64/44 px values, 1% label on one line, qualifier on its own row at y 1428 above the caption |
 | 19 | Encode | Remotion's JPEG frame pipeline produced full-range `yuvj420p`, which some phone players mis-render; AAC ran 0.1 s past the picture | Final pass converts to broadcast-range `yuv420p` (BT.709 tagged, CRF 14) and trims audio to 90.000 s |
+| 20 | S01 | Style-frame review: the large fragment covered part of the subtitle "Antara hati, minda dan kebiasaan." through S01 | Fragment lowered and rescaled; the camera's dive target moved with it so the match cut still lands on rock |
 
 ## Checks against acceptance criteria
 

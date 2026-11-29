@@ -29,7 +29,7 @@ interface CamKey {
 const CAM: CamKey[] = [
   {f: 0, pos: [0.35, 0.9, 17.5], tgt: [0, 0.62, 0], fov: 28},
   {f: 150, pos: [0.12, 0.8, 13.6], tgt: [0, 0.6, 0], fov: 28, ease: E.inOutSine},
-  {f: 180, pos: [-0.55, 2.35, 2.6], tgt: [-0.68, 2.45, 0], fov: 28, ease: E.inCubic},
+  {f: 180, pos: [-0.5, 2.15, 2.6], tgt: [-0.6, 2.25, 0], fov: 28, ease: E.inCubic},
   // S02 — match cut: from rock surface to the top face of a data block.
   {f: 180, pos: [0.15, 0.57, 2.4], tgt: [0.15, 0.57, 0], fov: 14, cut: true},
   {f: 236, pos: [0, -3.4, 30], tgt: [0, -0.05, 0], fov: 14, ease: E.outQuint},
@@ -296,7 +296,7 @@ const COLUMN: {y: number; s: V3}[] = [
 
 /** Opening composition: two large fragments framing the core, three far away. */
 const S01_FRAG: {pos: V3; s: number; rot: V3}[] = [
-  {pos: [-0.72, 2.5, 0], s: 0.6, rot: [0.4, 0.7, 0.1]},
+  {pos: [-0.62, 2.3, 0], s: 0.58, rot: [0.4, 0.7, 0.1]},
   {pos: [0.74, 1.02, 0.15], s: 0.56, rot: [-0.3, 2.2, 0.5]},
   {pos: [2.5, 3.9, -7], s: 0.42, rot: [1.2, 0.3, 0.8]},
   {pos: [2.9, 2.0, -12], s: 0.5, rot: [0.2, 1.4, 2.1]},
