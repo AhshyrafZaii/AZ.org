@@ -44,20 +44,20 @@ export const S02Reality: React.FC = () => {
           pathLength={1} style={{strokeDasharray: `${draw} 1`}}
         />
         <rect x={cx - half - 6} y={cy - half - 6} width={(half + 6) * 2} height={(half + 6) * 2} fill="none" stroke={C.copper} strokeWidth={2.5} opacity={neverO} />
-        <line x1={cx} y1={cy + half + 6} x2={cx} y2={1330} stroke={C.copper} strokeWidth={1.5} opacity={neverO * p(f, 392, 410)} />
+        <line x1={cx} y1={cy + half + 6} x2={cx} y2={1284} stroke={C.copper} strokeWidth={1.5} opacity={neverO * p(f, 392, 410)} />
       </svg>
 
-      <div style={{position: 'absolute', left: SAFE.left, top: 1300, opacity: restO, width: 460}}>
-        <div style={{fontFamily: FONT.display, fontWeight: 700, fontSize: 76, letterSpacing: '-0.04em', color: C.ivory, lineHeight: 1}}>{S02.rest.value}</div>
-        <div style={{fontFamily: FONT.text, fontSize: 25, lineHeight: 1.3, color: C.mineral, marginTop: 10}}>{S02.rest.label}</div>
+      <div style={{position: 'absolute', left: SAFE.left, top: 1276, opacity: restO, width: 470}}>
+        <div style={{fontFamily: FONT.display, fontWeight: 700, fontSize: 64, letterSpacing: '-0.04em', color: C.ivory, lineHeight: 1}}>{S02.rest.value}</div>
+        <div style={{fontFamily: FONT.text, fontSize: 24, lineHeight: 1.28, color: C.mineral, marginTop: 8}}>{S02.rest.label}</div>
       </div>
-      <div style={{position: 'absolute', left: 600, top: 1342, opacity: neverO, width: 330}}>
-        <div style={{fontFamily: FONT.display, fontWeight: 700, fontSize: 48, letterSpacing: '-0.03em', color: C.copper, lineHeight: 1}}>{S02.never.value}</div>
-        <div style={{fontFamily: FONT.text, fontSize: 23, lineHeight: 1.3, color: C.mineral, marginTop: 8}}>{S02.never.label}</div>
-        <div style={{fontFamily: FONT.mono, fontSize: 19, color: C.copper, marginTop: 6}}>{S02.never.nest}</div>
+      <div style={{position: 'absolute', left: 596, top: 1288, opacity: neverO, width: 344}}>
+        <div style={{fontFamily: FONT.display, fontWeight: 700, fontSize: 44, letterSpacing: '-0.03em', color: C.copper, lineHeight: 1}}>{S02.never.value}</div>
+        <div style={{fontFamily: FONT.text, fontSize: 22, lineHeight: 1.28, color: C.mineral, marginTop: 8, whiteSpace: 'nowrap'}}>{S02.never.label}</div>
+        <div style={{fontFamily: FONT.mono, fontSize: 21, color: C.copper, marginTop: 4}}>{S02.never.nest}</div>
       </div>
       <Micro text={S02.gridNote} from={262} to={end} color={C.mineral} size={21} style={{left: project(f, cell(9.5, -0.5)).x - 128, top: project(f, cell(9.5, -0.5)).y - 30}} />
-      <Body text={S02.qualifier} from={430} to={end} color={C.ivory} size={27} weight={500} width={860} style={{left: SAFE.left, top: 1452}} />
+      <Body text={S02.qualifier} from={430} to={end} color={C.ivory} size={25} weight={500} width={868} style={{left: SAFE.left, top: 1428}} />
     </>
   );
 };

@@ -469,7 +469,7 @@ export const ringVis = (f: number) => Math.min(p(f, 898, 914, E.outCubic), 1 - p
 
 export const planeAt = (f: number) => ({
   vis: Math.min(p(f, 1268, 1296), 1 - p(f, 1488, 1520)),
-  y: -0.6 - 2.5 * p(f, 1488, 1530, E.inCubic),
+  y: -0.6 - 9 * p(f, 1488, 1544, E.inCubic),
 });
 
 export const PILLARS = 26;

@@ -29,6 +29,9 @@ Date: 2026-11-29 · Composition `InvisibleResistance` · Remotion 4.0.547 · Thr
 | 14 | Final VO line | 3.0 words/s, too fast to read | Window widened to 2598–2688 (2.3 words/s) |
 | 15 | Research | E02/E03 sample sizes could not be verified | Removed from screen (see RESEARCH_REGISTER) |
 | 16 | Build | `render.sh` was edited while bash was executing it, so its final ffprobe line failed (the video was fine) | Never edit a running script. The preview is now derived from the master |
+| 17 | S05 start | **Second unintended cut at frame 1533** (found by `measure cuts` on master v1): the stone plane was unmounted while still partly in view | Plane falls 9 units with an accelerating ease and is unmounted only at 1546, fully below frame |
+| 18 | S02 | **Qualifier line overlapped "Termasuk dalam ≈24%"** at full resolution (hidden at contact-sheet scale) | Lower block re-laid out: 64/44 px values, 1% label on one line, qualifier on its own row at y 1428 above the caption |
+| 19 | Encode | Remotion's JPEG frame pipeline produced full-range `yuvj420p`, which some phone players mis-render; AAC ran 0.1 s past the picture | Final pass converts to broadcast-range `yuv420p` (BT.709 tagged, CRF 14) and trims audio to 90.000 s |
 
 ## Checks against acceptance criteria
 

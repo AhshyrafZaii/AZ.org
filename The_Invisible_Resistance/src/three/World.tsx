@@ -295,7 +295,7 @@ const Rods: React.FC<{m: Mats}> = ({m}) => {
 const Plane: React.FC<{m: Mats}> = ({m}) => {
   const f = useF();
   const s = planeAt(f);
-  if (f < 1258 || f > 1532) return null;
+  if (f < 1258 || f > 1546) return null; // unmounted only once fully below frame
   // Rises from well below frame (never pops into view), as the camera tilts down.
   const enter = Math.min(1, Math.max(0, (f - 1258) / 40));
   const y = s.y - 6 * Math.pow(1 - enter, 3);
